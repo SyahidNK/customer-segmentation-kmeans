@@ -92,8 +92,9 @@ streamlit run app.py
 
 Syahid Nur Khomsyi
 
+Bachelor of Data Science
+
+Telkom University Purwokerto
+
 - LinkedIn:
   https://www.linkedin.com/in/syahid-nur-khomsyi/
-
-- GitHub:
-  https://github.com/SyahidNK
